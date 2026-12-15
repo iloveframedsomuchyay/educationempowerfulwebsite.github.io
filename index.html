@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Header and Vertical Scrollable Link Boxes</title>
+  <style>
+    /* Basic page styling */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f9;
+    }
+
+    /* Header styling */
+    header h1 {
+      font-size: 2rem;
+      color: #333;
+      margin-bottom: 15px;
+    }
+
+    /* Vertical scroll wheel container */
+    .scroll-container {
+      display: flex;
+      flex-direction: column;        /* Stacks boxes vertically */
+      gap: 15px;                     /* Space between boxes */
+      width: 240px;                  /* Width of the scroll area */
+      height: 350px;                 /* Fixed height triggers vertical scroll */
+      overflow-y: auto;              /* Enables vertical scrolling */
+      padding: 15px;
+      background-color: #e9ecef;
+      border-radius: 12px;
+      scroll-behavior: smooth;       /* Smooth scrolling effect */
+      scroll-snap-type: y mandatory; /* Snaps boxes vertically into place */
+    }
+
+    /* Clickable box styling */
+    .scroll-box {
+      flex: 0 0 auto;                /* Prevents boxes from shrinking */
+      height: 100px;
+      background-color: #007bff;
+      color: white;
+      text-decoration: none;         /* Removes default link underline */
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      font-weight: bold;
+      scroll-snap-align: start;
+      transition: transform 0.2s, background-color 0.2s;
+    }
+
+    /* Hover effect for better user feedback */
+    .scroll-box:hover {
+      background-color: #0056b3;
+      transform: scale(1.02);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Text</h1>
+  </header>
+
+  <!-- Vertical Scroll Wheel with Link Boxes -->
+  <div class="scroll-container">
+    <a href="https://iloveframedsomuchyay.github.io/rbmod.github.io/" class="scroll-box">Retro Bowl Modded</a>
+    <a href="https://example.com" class="scroll-box">Box 2</a>
+    <a href="https://example.com" class="scroll-box">Box 3</a>
+    <a href="https://example.com" class="scroll-box">Box 4</a>
+    <a href="https://example.com" class="scroll-box">Box 5</a>
+    <a href="https://example.com" class="scroll-box">Box 6</a>
+  </div>
+
+</body>
+</html>
